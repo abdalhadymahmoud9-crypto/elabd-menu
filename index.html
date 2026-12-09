@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حلواني العبد — منيو</title>
+<meta name="description" content="منيو حلواني العبد — من طلعت حرب لكل مصر: حلويات شرقية وغربية من ١٩٧٤.">
+<meta property="og:title" content="منيو حلواني العبد">
+<meta property="og:description" content="من طلعت حرب لكل مصر: حلويات شرقية وغربية من ١٩٧٤.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14543F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6F1E7; --ink:#22201C; --muted:#6E665A;
+    --green:#14543F; --gold:#9A8A5A;
+    --dark:#2B211A; --mint:#DCEAE1; --sand:#F0E2C4; --lilac:#EFE2EA; --rose:#F6DFD8;
+    --card:#FFFFFF; --line:rgba(34,32,28,.12);
+    --r:26px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"Tajawal",system-ui,sans-serif;
+       font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:18px 18px 120px}
+  /* nav */
+  .nav{position:sticky;top:0;z-index:40;background:rgba(246,241,231,.92);backdrop-filter:blur(10px);
+        border-bottom:1px solid var(--line)}
+  .nav-in{max-width:1180px;margin:0 auto;display:flex;gap:8px;align-items:center;justify-content:center;
+           padding:10px 14px;overflow-x:auto;scrollbar-width:none}
+  .nav-in::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);
+         color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+  .chip.on{background:var(--ink);color:#F6F1E7;border-color:var(--ink)}
+  .nav-plus{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);
+             display:grid;place-items:center;font-size:18px;color:var(--muted);text-decoration:none}
+  /* hero */
+  .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:16px;margin-top:16px}
+  .hero-media{border-radius:var(--r);overflow:hidden;background:#E7E0D3;min-height:360px;position:relative}
+  .hero-stock{position:absolute;inset-inline-end:12px;bottom:12px;background:rgba(34,32,28,.62);color:#fff;
+               border-radius:6px;padding:3px 8px;font-size:11px}
+  .hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero-card{background:var(--green);color:#F6F1E7;border-radius:var(--r);padding:30px 30px 32px;
+              display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+  .logo-mark{width:58px;height:58px;border-radius:50%;background:#F6F1E7;color:var(--green);
+              display:grid;place-items:center;font-family:"Amiri",serif;font-size:28px;font-weight:700;
+              box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .hero-rule{width:100%;height:1px;background:rgba(246,241,231,.28);margin:16px 0 6px}
+  .menu-word{font-family:"Amiri",serif;font-style:italic;font-size:15px;letter-spacing:.42em;
+              color:rgba(246,241,231,.72);margin:0 0 6px}
+  .hero-card h1{font-family:"Amiri",serif;font-size:46px;line-height:1.15;margin:0 0 10px;font-weight:700}
+  .hero-card .tag{font-size:14.5px;line-height:1.7;color:rgba(246,241,231,.85);max-width:34ch;margin:0 0 14px}
+  .hours{border:1px solid rgba(246,241,231,.35);border-radius:999px;padding:6px 14px;font-size:12.5px;
+          color:rgba(246,241,231,.9);margin-bottom:16px}
+  .cta{background:#F6F1E7;color:#1D3B31;border-radius:14px;padding:13px 26px;text-decoration:none;
+        font-weight:800;font-size:16px;display:inline-flex;align-items:center;gap:8px}
+  /* blocks */
+  .block{border-radius:var(--r);padding:26px 26px 30px;margin-top:16px}
+  .tint-dark{background:var(--dark);color:#F3EADC}
+  .tint-mint{background:var(--mint)}
+  .tint-sand{background:var(--sand)}
+  .tint-lilac{background:var(--lilac)}
+  .tint-rose{background:var(--rose)}
+  .tint-cream{background:#FBF7EF;border:1px solid var(--line)}
+  .block-head{margin-bottom:18px}
+  .kicker{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;
+           letter-spacing:.04em;color:var(--gold);margin-bottom:4px}
+  .tint-dark .kicker{color:#C8A96A}
+  .kicker .num{font-variant-numeric:tabular-nums}
+  .block-head h2{font-family:"Amiri",serif;font-size:38px;line-height:1.2;margin:0 0 4px;font-weight:700}
+  .block-head .sub{margin:0;font-size:14px;color:var(--muted)}
+  .tint-dark .block-head .sub{color:rgba(243,234,220,.7)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--card);border-radius:18px;padding:10px;box-shadow:0 4px 14px rgba(43,33,26,.06)}
+  .tint-dark .card{background:#3A2C22;box-shadow:none}
+  .card-media{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#E9E2D6}
+  .card-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge-price{position:absolute;inset-inline-start:10px;bottom:10px;background:#fff;color:#22201C;
+                border-radius:999px;padding:5px 12px;font-weight:800;font-size:14px;
+                box-shadow:0 3px 10px rgba(0,0,0,.18);display:inline-flex;align-items:baseline;gap:2px}
+  .badge-price .cur{font-size:11px;font-weight:700;opacity:.65}
+  .badge-price.wa{font-size:11.5px;font-weight:700;padding:5px 9px}
+  .badge-flag{position:absolute;inset-inline-end:10px;top:10px;background:var(--green);color:#F6F1E7;
+               border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700}
+  .badge-tag{position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(34,32,28,.62);color:#fff;
+              border-radius:6px;padding:2px 7px;font-size:10px;letter-spacing:.02em}
+  .pnote{position:absolute;inset-inline-start:10px;top:10px;background:rgba(34,32,28,.7);color:#fff;
+          border-radius:6px;padding:2px 7px;font-size:10px}
+  .card-name{font-size:17px;font-weight:800;margin:10px 2px 2px}
+  .card-desc{font-size:12.5px;color:var(--muted);margin:0 2px 4px;line-height:1.55}
+  .tint-dark .card-desc{color:rgba(243,234,220,.68)}
+  .rows{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+  .row{display:flex;align-items:flex-end;gap:8px;padding:11px 2px;border-top:1px solid var(--line)}
+  .tint-dark .row{border-color:rgba(243,234,220,.16)}
+  .row:first-child{border-top:0}
+  .row-main{display:flex;flex-direction:column;max-width:70%}
+  .row-name{font-weight:800;font-size:16px}
+  .row-desc{font-size:12px;color:var(--muted);line-height:1.5}
+  .tint-dark .row-desc{color:rgba(243,234,220,.65)}
+  .dots{flex:1;border-bottom:1.5px dotted rgba(34,32,28,.28);margin-bottom:7px;min-width:24px}
+  .tint-dark .dots{border-color:rgba(243,234,220,.3)}
+  .row-price{font-weight:800;font-size:15px;white-space:nowrap;display:inline-flex;align-items:baseline;gap:2px}
+  .row-price .cur{font-size:11px;opacity:.6}
+  .row-price.wa{font-size:12px;font-weight:700;opacity:.75}
+  /* footer */
+  .foot{margin-top:22px;text-align:center;color:var(--muted);font-size:12.5px;line-height:2}
+  .foot a{color:var(--muted)}
+  .foot .brand{font-family:"Amiri",serif;font-size:22px;color:var(--ink);margin-bottom:4px}
+  /* sticky order bar */
+  .orderbar{position:fixed;inset-inline:0;bottom:0;z-index:60;display:none;
+             padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+             background:rgba(246,241,231,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .orderbar-in{max-width:1180px;margin:0 auto;display:flex;gap:8px}
+  .orderbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;
+               padding:14px;font-weight:800;text-decoration:none;font-size:15px}
+  .orderbar .main{background:var(--green);color:#F6F1E7}
+  .orderbar .call{flex:0 0 62px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:20px}
+  @media (max-width:860px){
+    .wrap{padding:12px 12px 120px}
+    .hero{grid-template-columns:1fr;gap:12px}
+    .hero-media{min-height:230px;max-height:260px;order:2}
+    .hero-card{order:1;padding:26px 20px 28px}
+    .hero-card h1{font-size:34px}
+    .block{padding:20px 16px 24px;border-radius:22px}
+    .block-head h2{font-size:30px}
+    .cards{grid-template-columns:1fr 1fr;gap:10px}
+    .card-name{font-size:15px}
+    .card-desc{font-size:11.5px}
+    .row-main{max-width:64%}
+    .orderbar{display:block}
+  }
+  @media (max-width:380px){ .cards{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-in"><a class="chip on" href="#s1">شرقي</a><a class="chip" href="#s2">غربي</a><a class="chip" href="#s3">علب</a><a class="nav-plus" href="tel:17111" aria-label="اطلب">+</a></div></nav>
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-card">
+      <div class="logo-mark">ع</div>
+      <div class="hero-rule"></div>
+      <p class="menu-word">menu</p>
+      <h1>حلواني العبد</h1>
+      <p class="tag">من طلعت حرب لكل مصر: حلويات شرقية وغربية من ١٩٧٤.</p>
+      <span class="hours">أوردر أونلاين وتوصيل</span>
+      <a class="cta" href="tel:17111" target="_blank" rel="noopener">اطلب من الخط الساخن</a>
+    </div>
+    <div class="hero-media"><img src="img/c08c9854bf.png" alt="حلواني العبد"></div>
+  </section>
+    <section class="block tint-sand" id="s1">
+      <header class="block-head">
+        <span class="kicker">شرقي<span class="dot">·</span><span class="num">٠١</span></span>
+        <h2>حلويات شرقية</h2>
+        <p class="sub">كنافة وبسبوسة ورموش الست على طريقة العبد</p>
+      </header>
+      <div class="cards">
+      <article class="card">
+        <div class="card-media">
+          <img src="img/c08c9854bf.png" alt="كنافة كريمة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>235</span><span class="badge-flag">الأكثر طلبًا</span>
+        </div>
+        <h3 class="card-name">كنافة كريمة</h3>
+        <p class="card-desc">كنافة بالكريمة الطازجة والعسل</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/904aaca555.png" alt="كنافة مكسرات" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>275</span>
+        </div>
+        <h3 class="card-name">كنافة مكسرات</h3>
+        <p class="card-desc">كنافة بالعسل وجوز الهند والبندق والزبيب</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/b8f6d30030.png" alt="بسبوسة بندق" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>200</span>
+        </div>
+        <h3 class="card-name">بسبوسة بندق</h3>
+        <p class="card-desc">بسبوسة مغطاة بالبندق</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/a097d9ba7b.png" alt="بسبوسة سادة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>170</span>
+        </div>
+        <h3 class="card-name">بسبوسة سادة</h3>
+        <p class="card-desc">بسبوسة بالعسل والسمن</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/553176b527.png" alt="رموش الست" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>165</span>
+        </div>
+        <h3 class="card-name">رموش الست</h3>
+        <p class="card-desc">دقيق وسكر بودرة وجوز هند وزبدة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/ea4014579d.webp" alt="مشكل شرقي مكسرات" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>650</span>
+        </div>
+        <h3 class="card-name">مشكل شرقي مكسرات</h3>
+        <p class="card-desc">طبق مشكل من الحلويات الشرقية</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/9a08ab836d.webp" alt="بلح الشام" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>80</span>
+        </div>
+        <h3 class="card-name">بلح الشام</h3>
+        <p class="card-desc">علبة صغيرة</p>
+      </article>
+      </div>
+      <div class="rows">
+      <div class="row">
+        <div class="row-main"><span class="row-name">صوابع زينب</span><span class="row-desc">سميد ودقيق فاخر</span></div>
+        <span class="dots"></span>
+        <span class="row-price"><span class="cur">ج</span>115</span>
+      </div>
+      </div>
+    </section>
+    <section class="block tint-dark" id="s2">
+      <header class="block-head">
+        <span class="kicker">غربي<span class="dot">·</span><span class="num">٠٢</span></span>
+        <h2>جاتوه وحلويات غربية</h2>
+        <p class="sub">قطع الجاتوه الطازة من فرن العبد</p>
+      </header>
+      <div class="cards">
+      <article class="card">
+        <div class="card-media">
+          <img src="img/1adeb6023e.png" alt="جاتوه موس ريد فيلفيت" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>65</span><span class="badge-flag">جديد</span>
+        </div>
+        <h3 class="card-name">جاتوه موس ريد فيلفيت</h3>
+        <p class="card-desc">طبقات ريد فيلفيت وكريمة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/58cba329c5.png" alt="جاتوه موس شوكوليت كافيه" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>60</span>
+        </div>
+        <h3 class="card-name">جاتوه موس شوكوليت كافيه</h3>
+        <p class="card-desc">شوكولاتة وفادج وموس قهوة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/889006de1d.webp" alt="إكلير شوكولاتة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">إكلير شوكولاتة</h3>
+        <p class="card-desc">مقرمش من برة وكريمي من جوه</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/ee4dc7e249.png" alt="جاتوه ميلفيه كراميل" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">جاتوه ميلفيه كراميل</h3>
+        <p class="card-desc">ثلاث طبقات معجنات وصوص كراميل</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/accb6029a7.png" alt="جاتوه ميلفيه شوكولاتة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">جاتوه ميلفيه شوكولاتة</h3>
+        <p class="card-desc">طبقات معجنات وشوكولاتة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/6ebceb118b.png" alt="جاتوه خوخ" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">جاتوه خوخ</h3>
+        <p class="card-desc">قطعة جاتوه بالخوخ</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/cc3d1a6c62.png" alt="جاتوه سويس رول كريمة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">جاتوه سويس رول كريمة</h3>
+        <p class="card-desc">رول كريمة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/9e00e6eba6.png" alt="جاتوه شوكوليت ماجيك" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>55</span>
+        </div>
+        <h3 class="card-name">جاتوه شوكوليت ماجيك</h3>
+        <p class="card-desc">شوكولاتة غنية</p>
+      </article>
+      </div>
+
+    </section>
+    <section class="block tint-mint" id="s3">
+      <header class="block-head">
+        <span class="kicker">علب<span class="dot">·</span><span class="num">٠٣</span></span>
+        <h2>علب ومشكل للتجمعات</h2>
+        <p class="sub">علب جاهزة للزيارات والمناسبات</p>
+      </header>
+      <div class="cards">
+      <article class="card">
+        <div class="card-media">
+          <img src="img/910cc2b28b.webp" alt="علبة مشكل مكسرات (كبير)" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>490</span>
+        </div>
+        <h3 class="card-name">علبة مشكل مكسرات (كبير)</h3>
+        <p class="card-desc">تشكيلة شرقية بالمكسرات</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/9fcafd8eb4.webp" alt="علبة مشكل مكسرات (صغير)" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>225</span>
+        </div>
+        <h3 class="card-name">علبة مشكل مكسرات (صغير)</h3>
+        <p class="card-desc">تشكيلة شرقية بالمكسرات</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/9884a8362d.webp" alt="علبة مشكل بقلاوة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>170</span>
+        </div>
+        <h3 class="card-name">علبة مشكل بقلاوة</h3>
+        <p class="card-desc">بقلاوة مشكلة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/d3f98c8ae8.webp" alt="علبة كنافة رولز" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>175</span>
+        </div>
+        <h3 class="card-name">علبة كنافة رولز</h3>
+        <p class="card-desc">كنافة رول جاهزة</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/058b914bb7.png" alt="علبة قمورة" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>225</span>
+        </div>
+        <h3 class="card-name">علبة قمورة</h3>
+        <p class="card-desc">حلوى القمورة الشرقية</p>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="img/cd09464f05.webp" alt="مشبك" loading="lazy">
+          <span class="badge-price"><span class="cur">ج</span>100</span>
+        </div>
+        <h3 class="card-name">مشبك</h3>
+        <p class="card-desc">مشبك شرقي بالعسل</p>
+      </article>
+      </div>
+
+    </section>
+  <footer class="foot">
+    <div class="brand">حلواني العبد</div>
+    <div><a href="https://www.facebook.com/ElAbdPatisserieEgypt" target="_blank" rel="noopener">فيسبوك</a> · <a href="https://nop.elabdfoods.com/" target="_blank" rel="noopener">الموقع</a> · <a href="tel:17111">١٧١١١</a></div>
+    <div>الأسعار من قائمة العبد المعلنة على موقعه الرسمي، وقابلة للتغيير. الطلب على الخط الساخن ١٧١١١.</div>
+  </footer>
+</div>
+<div class="orderbar"><div class="orderbar-in">
+  <a class="main" href="tel:17111" target="_blank" rel="noopener">اطلب من الخط الساخن</a>
+  <a class="call" href="tel:17111" aria-label="اتصال">☎</a>
+</div></div>
+</body>
+</html>
